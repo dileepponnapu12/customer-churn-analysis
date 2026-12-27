@@ -10,4 +10,5 @@
 
 ## Recommendation
 Test incentives to move month-to-month customers to yearly contracts.
+<img width="1083" height="739" alt="Screenshot 2026-12-27 220413" src="https://github.com/user-attachments/assets/721172f4-7864-4942-b6d5-13a4c349ecfc" />
 
